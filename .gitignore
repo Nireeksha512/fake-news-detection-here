@@ -1,0 +1,17 @@
+# Python
+venv/
+_pycache_/
+*.pyc
+
+# Node
+node_modules/
+
+# Env
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Git mistake folder
+git/

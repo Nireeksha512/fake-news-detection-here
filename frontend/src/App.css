@@ -1,0 +1,146 @@
+/* ---------- CYBERPUNK BACKGROUND ---------- */
+body {
+  margin: 0;
+  padding: 0;
+  background: radial-gradient(circle at top, #00111c, #000000);
+  font-family: "Orbitron", sans-serif;
+  color: #bdefff;
+}
+
+/* ---------- CONTAINER ---------- */
+.cyber-container {
+  width: 70%;
+  margin: 50px auto;
+  padding: 30px;
+  border: 2px solid #0abcf9;
+  border-radius: 15px;
+  background: rgba(0, 25, 40, 0.35);
+  backdrop-filter: blur(10px);
+  box-shadow: 0px 0px 30px #0abcf947, inset 0px 0px 20px #0abcf920;
+}
+
+/* ---------- TITLE (GLITCH EFFECT) ---------- */
+.cyber-title {
+  text-align: center;
+  font-size: 2.8rem;
+  font-weight: bold;
+  color: #7edcff;
+  text-shadow: 0 0 12px #0abcf9, 0 0 30px #0abcf9;
+}
+
+.glitch {
+  animation: glitch 1.5s infinite;
+}
+
+@keyframes glitch {
+  0% { text-shadow: 2px 2px #0af, -2px -2px #f0f; }
+  50% { text-shadow: -2px 2px #0af, 2px -2px #f0f; }
+  100% { text-shadow: 2px 2px #0af, -2px -2px #f0f; }
+}
+
+/* ---------- INPUT ---------- */
+.cyber-input {
+  width: 100%;
+  height: 170px;
+  margin-top: 20px;
+  padding: 15px;
+  font-size: 1rem;
+  background: rgba(0, 40, 60, 0.4);
+  color: #d7f7ff;
+  border: 1px solid #0abcf9;
+  border-radius: 10px;
+  outline: none;
+  resize: none;
+  box-shadow: inset 0 0 15px #0abcf95c;
+}
+
+/* ---------- BUTTON ---------- */
+.cyber-btn {
+  margin-top: 20px;
+  width: 100%;
+  padding: 15px;
+  background: #0abcf9;
+  font-size: 1.1rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  color: #002430;
+  transition: 0.3s ease;
+  box-shadow: 0px 0px 20px #0abcf9c0;
+}
+
+.cyber-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0px 0px 35px #0abcf9ee;
+}
+
+/* ---------- LOADING / SCAN EFFECT ---------- */
+.scanner {
+  margin-top: 30px;
+  padding: 20px;
+  border: 2px solid #13e8ff;
+  background: rgba(0, 40, 60, 0.4);
+  border-radius: 10px;
+  position: relative;
+  overflow: hidden;
+  height: 120px;
+}
+
+.scan-line {
+  width: 100%;
+  height: 4px;
+  background: #13e8ff;
+  position: absolute;
+  top: 0;
+  left: 0;
+  animation: scan 1.5s infinite linear;
+  box-shadow: 0 0 15px #13e8ff;
+}
+
+@keyframes scan {
+  0% { top: 0; }
+  100% { top: 100%; }
+}
+
+.loading-text {
+  margin-top: 70px;
+  text-align: center;
+  color: #13e8ff;
+  font-size: 1.2rem;
+  animation: pulse 1s infinite ease-in-out;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 0.3; }
+  50% { opacity: 1; }
+}
+
+/* ---------- RESULT ---------- */
+.cyber-output {
+  margin-top: 25px;
+  padding: 20px;
+  border: 2px solid #13e8ff;
+  background: rgba(0, 40, 60, 0.4);
+  border-radius: 10px;
+  font-size: 1.5rem;
+  text-shadow: 0 0 10px #13e8ff;
+}
+
+.glitch-text {
+  animation: glitch-text 1.2s infinite;
+}
+
+@keyframes glitch-text {
+  0% { transform: skew(0.3deg); }
+  20% { transform: skew(-0.3deg); }
+  40% { transform: skew(0.2deg); }
+  60% { transform: skew(-0.2deg); }
+  80% { transform: skew(0.1deg); }
+  100% { transform: skew(0); }
+}
+
+.label {
+  color: #13e8ff;
+  font-weight: bold;
+}
